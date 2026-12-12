@@ -2,7 +2,7 @@
 
 An interactive CMF (colour, material, finish) chip visualizer. Pick a Pantone colour, set the finish and texture, and see it on a rendered injection-moulded colour chip. Save the chips you like to an inspiration board.
 
-**Use it online:** https://blastpheem.github.io/chipset-mixer/
+**Use it online:** https://n2thewild.github.io/chipset-mixer/
 
 ## What it does
 
